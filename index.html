@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0;url=https://nexa-lovelab.com/compatibility-free" />
+    <title>AI相性占い</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: #0a0612;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        color: #fff;
+      }
+      .logo {
+        font-size: 42px;
+        font-weight: 900;
+        letter-spacing: -0.05em;
+        background: linear-gradient(90deg, #ff7e61, #f9a620, #4cd97b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 24px;
+      }
+      .spinner {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        border: 2px solid transparent;
+        background:
+          linear-gradient(#0a0612, #0a0612) padding-box,
+          linear-gradient(to right, #ec4899, #a855f7, #6366f1) border-box;
+        animation: spin 1s linear infinite;
+        box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+        margin-bottom: 20px;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .message {
+        font-size: 13px;
+        color: rgba(196, 181, 253, 0.8);
+        letter-spacing: 0.15em;
+        margin-bottom: 32px;
+        animation: pulse 1.5s ease-in-out infinite;
+      }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+      .fallback {
+        font-size: 12px;
+        color: rgba(255,255,255,0.3);
+      }
+      .fallback a {
+        color: rgba(168, 85, 247, 0.8);
+        text-decoration: underline;
+      }
+    </style>
+    <script>window.location.replace("https://nexa-lovelab.com/compatibility-free");</script>
+  </head>
+  <body>
+    <div class="logo">AI相性占い</div>
+    <div class="spinner"></div>
+    <p class="message">移動しています...</p>
+    <p class="fallback">自動で移動しない場合は<a href="https://nexa-lovelab.com/compatibility-free">こちら</a>をタップ</p>
+  </body>
+</html>
